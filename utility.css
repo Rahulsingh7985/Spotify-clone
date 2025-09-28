@@ -1,0 +1,30 @@
+.flex{
+    display: flex;
+}
+.border{
+    border: solid red;
+    margin: 3px;
+}
+.invert{
+    filter: invert(1);
+}
+.bg-black{
+    background-color: black;
+    color: white;
+}
+.bg-grey{
+    background-color: #121212;
+    color: white;
+}
+.m-1{
+    margin: 7px;
+}
+.rounded{
+    border-radius: 5px;
+}
+.p-1{
+    padding: 15px;
+}
+
+
+

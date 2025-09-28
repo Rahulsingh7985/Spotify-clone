@@ -1,0 +1,175 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto", sans-serif;
+}
+body{
+    background-color: black;
+    color: white;
+}
+
+.left{
+    width: 25vw;
+    
+}
+.right{
+    width: 75vw;
+    position: relative;
+}
+.container{
+    display: flex;
+}
+
+.home ul li{
+    width: 18px;
+    list-style: none;
+    display: flex;
+    gap: 8px;
+    padding-top: 15px;
+    font-weight: bold;
+}
+.library{
+    min-height: 73vh;
+    position: relative;
+}
+.footer{
+    display: flex;
+    gap: 10px;
+    font-size: 14px;
+    position: absolute;
+    bottom: 0;
+    padding: 15px;
+    flex-wrap: wrap;
+    
+}
+.footer a{
+    color: gray;
+}
+.nav img{
+    width: 20px;
+}
+.header {
+    justify-content: space-between;
+    background-color: #1f1f1f;
+    padding: 8px;
+    display: flex;          /* Already used, keep it */
+    align-items: center;    /* ✅ Add this line */
+}
+
+
+.buttons > * {
+    margin-left: 10px;
+    padding: 8px 15px;  /* Apply padding as needed */
+}
+
+.SignUpbtn{
+    background-color:#1f1f1f ;
+    color: rgb(75, 72, 72);
+    border: none;
+    outline: none;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 15px;
+}
+.SignUpbtn:hover{
+    background-color:#1f1f1f ;
+    color: white;
+    border: none;
+    outline: none;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 16px;
+}
+.LogInbtn{
+    background-color: white;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 30px;
+    width: 90px;
+    padding: 10px;
+    
+}
+.LogInbtn:hover{
+    background-color: white;
+    font-size: 19px;
+    font-weight: bold;
+    border-radius: 30px;
+    width: 92px;
+    padding: 10px;
+    
+}
+.cardContainer{
+    display: flex;
+    margin: 5px;
+    gap: 8px;
+    flex-wrap: wrap;
+   
+}
+.card{
+    width: 165px;
+    padding: 10px;
+    border-radius: 5px;
+    position: relative;
+   
+}
+.card:hover{
+    background-color: #1f1f1f;
+}
+.card >*{
+    padding-top: 5px;
+}
+.card img{
+    width:100%;
+    object-fit: contain;
+}
+.card .playButton img{
+    width:50px;
+    position: absolute;
+    top: 49%;
+    left: 65%;
+    opacity: 0;
+    transition: all 1s ease-out;
+}
+.card:hover .playButton img{
+    opacity: 1;
+}
+.playbar{
+    position: absolute;
+    bottom: 10px;
+    width: 90%;
+    background-color: black;
+    padding: 15px;
+}
+.songbutton img{
+    width: 30px;
+   
+}
+.songbutton{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.songList ul{
+    padding: 30px;
+}
+.songList ul li img{
+    width: 25px;
+}
+.songList ul li{
+    padding: 5px;
+   list-style-type: decimal;
+   display: flex;
+   justify-content: space-between;
+   gap: 5px;
+   border: solid black;
+   margin: 5px;
+}
+.playnow{
+    display: flex;
+    gap: 5px;
+    justify-items: center;
+    align-items: center;
+}
